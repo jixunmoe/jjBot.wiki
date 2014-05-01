@@ -1,1 +1,3 @@
-Welcome to the jjBot wiki!
+欢迎使用 jjBot。
+该百科尚未完善，另外怎么邀请他人一同编辑 Wiki 我也不知道嗷 oAo。
+总之，现在还是个坑。
