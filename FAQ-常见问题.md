@@ -16,3 +16,11 @@ A: 请拖到页面底部，善用 Wiki 导航。
 
 ## Q: 后台登录密码是多少! 怎么改掉!
 A: 请参见 [[配置 - web.auth 选项|配置机器人#web]]
+
+## Q: 提示错误 50
+A: 
+```
+Fetch friend list(50): ptWebQQ expired, reboot jjBot without --shareLogin.
+```
+
+一般是 ptwebqq 这个值过期或 tx 又改了哈希算法了。
